@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "commonjs",
+    "outDir": "./dist",
+    "rootDir": "./src",
+    "strict": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "types": ["node"],
+    
+  },
+   "include": ["src/**/*", "src/generated/**/*","prisma/prismaClient.ts", "src/config/db.ts", "src/generated"],
+  "exclude": ["node_modules", "dist"]
+}
